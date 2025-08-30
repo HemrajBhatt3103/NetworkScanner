@@ -1,0 +1,37 @@
+======================================================================
+           NETWORK SECURITY SCAN REPORT
+======================================================================
+Target Host   : 192.168.1.7
+Scan Date     : 2025-08-30 23:20:51
+Scan Profile  : Quick Scan (top 100 ports, no service detection)
+Scan Arguments: -Pn -T4 -F --reason
+Scanner       : Nmap Network Scanner
+======================================================================
+
+[PORT SCAN RESULTS]
+----------------------------------------------------------------------
+Port     State      Service         Version                   Reason    
+----------------------------------------------------------------------
+135/tcp     open       msrpc                                     syn-ack   
+139/tcp     open       netbios-ssn                               syn-ack   
+445/tcp     open       microsoft-ds                              syn-ack   
+
+[OS DETECTION]
+  Unknown
+
+[✅ No vulnerabilities detected]
+
+======================================================================
+                    SECURITY SUMMARY
+======================================================================
+Open Ports Found: 3
+Vulnerabilities : 0
+✅ RISK LEVEL: LOW (Few open ports detected)
+
+======================================================================
+                     SCAN STATISTICS
+======================================================================
+Total Scan Time : 0.2 seconds
+Ports Scanned   : 3
+Response Rate   : 3/3 ports open
+Report Generated: 2025-08-30 23:20:51
